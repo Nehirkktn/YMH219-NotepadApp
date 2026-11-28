@@ -7,7 +7,7 @@
 
 > Uygulamayı kapat, bilgisayarı kapat, ertesi gün aç: notların yerinde. 💾
 
-Dışarıdan sade bir not defteri, ama işin asıl kısmı arka planda: notlar **JSON'a serileştirilip** dosyaya yazılıyor ve uygulama açılır açılmaz geri geliyor. YMH 219 Nesne Tabanlı Programlama dersi için geliştirdim.
+Dışarıdan sade bir not defteri, ama işin asıl kısmı arka planda: notlar **JSON'a serileştirilip** dosyaya yazılıyor ve uygulama açılır açılmaz geri geliyor. YMH 219 Nesne Tabanlı Programlama dersi için **Claude (yapay zekâ) ile birlikte** geliştirdim.
 
 ![Ana ekran](screenshots/ana-ekran.png)
 
@@ -61,7 +61,7 @@ classDiagram
     Form1 --> NotDeposu
 ```
 
-Arayüzü (`Form1`) veri işlerinden ayırdım: form sadece butonları ve listeyi yönetiyor, dosyaya yazma ve okuma tamamen `NotDeposu`'nun işi.
+Arayüz (`Form1`) veri işlerinden ayrı: form sadece butonları ve listeyi yönetiyor, dosyaya yazma ve okuma tamamen `NotDeposu`'nun işi.
 
 ## 🚀 Çalıştır
 
